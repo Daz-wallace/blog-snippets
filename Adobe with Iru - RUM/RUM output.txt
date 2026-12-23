@@ -1,0 +1,10 @@
+RemoteUpdateManager version is : 3.1.0.3
+Starting the RemoteUpdateManager...
+
+Following Updates are applicable on the system :
+		(LIBS/4.20.4/macarm64)
+		(ACR/19.1.0.43/macuniversal)
+		(PHSP/28.1.0.12/macuniversal)
+		(CCXP/7.19.0.3/macarm64)
+**************************************************
+RemoteUpdateManager exiting with Return Code (0)
